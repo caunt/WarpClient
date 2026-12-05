@@ -37,6 +37,6 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageReference Include="NetAgents.Analyzers" Version="26.11.12.1038" PrivateAssets="all" />
+    <PackageReference Include="NetAgents.Analyzers" Version="26.12.5.1545" PrivateAssets="all" />
   </ItemGroup>
 </Project>
